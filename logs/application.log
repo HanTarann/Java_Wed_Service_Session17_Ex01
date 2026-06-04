@@ -1,0 +1,90 @@
+2026-06-04T09:36:42.893+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Starting Session17Ex01Application using Java 17.0.16 with PID 17660 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01)
+2026-06-04T09:36:42.895+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T09:36:43.716+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-04T09:36:43.717+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-04T09:36:44.415+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-04T09:36:44.752+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1029edd7
+2026-06-04T09:36:44.753+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-04T09:36:44.803+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-04T09:36:45.308+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-04T09:36:45.589+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: deab973b-7b81-4ee7-a256-a451d6de7296
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-04T09:36:45.776+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Started Session17Ex01Application in 3.192 seconds (process running for 3.665)
+2026-06-04T09:37:11.711+07:00  INFO 17660 --- [Session17_Ex01] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-04T09:37:11.726+07:00  INFO 17660 --- [Session17_Ex01] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-04T09:37:11.856+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Starting Session17Ex01Application using Java 17.0.16 with PID 17660 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01)
+2026-06-04T09:37:11.857+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T09:37:12.333+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-04T09:37:12.333+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-04T09:37:12.515+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-04T09:37:12.538+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2c53bcfa
+2026-06-04T09:37:12.539+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-04T09:37:12.542+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-04T09:37:12.637+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-04T09:37:12.810+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 26c5ebf6-2a2f-4118-8021-7e60773e1d53
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-04T09:37:13.054+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Started Session17Ex01Application in 1.253 seconds (process running for 30.942)
+2026-06-04T09:37:14.465+07:00  INFO 17660 --- [Session17_Ex01] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-04T09:37:14.472+07:00  INFO 17660 --- [Session17_Ex01] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-06-04T09:37:14.554+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Starting Session17Ex01Application using Java 17.0.16 with PID 17660 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01)
+2026-06-04T09:37:14.554+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T09:37:14.960+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-04T09:37:14.960+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-04T09:37:15.089+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-06-04T09:37:15.108+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@28142ac0
+2026-06-04T09:37:15.108+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-06-04T09:37:15.110+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-04T09:37:15.153+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-04T09:37:15.253+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 3b276ae5-924d-49e4-9c53-430ea4dc4c6b
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-04T09:37:15.529+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Started Session17Ex01Application in 1.006 seconds (process running for 33.42)
+2026-06-04T09:38:55.793+07:00  INFO 17660 --- [Session17_Ex01] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-06-04T09:38:55.802+07:00  INFO 17660 --- [Session17_Ex01] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-06-04T09:38:55.939+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Starting Session17Ex01Application using Java 17.0.16 with PID 17660 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01)
+2026-06-04T09:38:55.939+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T09:38:56.344+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-04T09:38:56.344+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-04T09:38:56.452+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-06-04T09:38:56.467+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@60a845a2
+2026-06-04T09:38:56.467+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-06-04T09:38:56.469+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-04T09:38:56.558+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-04T09:38:56.670+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b348f4c8-4215-4e7f-8d7a-4eabf1635192
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-04T09:38:56.745+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Started Session17Ex01Application in 0.862 seconds (process running for 134.634)
+2026-06-04T09:38:58.307+07:00  INFO 17660 --- [Session17_Ex01] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-06-04T09:38:58.313+07:00  INFO 17660 --- [Session17_Ex01] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-06-04T09:38:58.652+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Starting Session17Ex01Application using Java 17.0.16 with PID 17660 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session17\Session17_Ex01)
+2026-06-04T09:38:58.653+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T09:38:58.980+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-04T09:38:58.980+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-04T09:38:59.125+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-06-04T09:38:59.138+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1d2860cb
+2026-06-04T09:38:59.138+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-06-04T09:38:59.138+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-04T09:38:59.230+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-04T09:38:59.340+07:00  WARN 17660 --- [Session17_Ex01] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 3b55dc80-cee9-44aa-8b8f-4e3a2ef38c25
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-04T09:38:59.422+07:00  INFO 17660 --- [Session17_Ex01] [restartedMain] ra.edu.Session17Ex01Application          : Started Session17Ex01Application in 0.92 seconds (process running for 137.323)
+2026-06-04T10:08:35.481+07:00  INFO 17660 --- [Session17_Ex01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-06-04T10:08:35.481+07:00  INFO 17660 --- [Session17_Ex01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
